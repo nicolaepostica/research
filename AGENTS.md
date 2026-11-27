@@ -34,6 +34,9 @@ Creează folderele când e nevoie de ele, nu dinainte:
 ```
 TODO.md                 # coada de sarcini
 AGENTS.md               # acest fișier
+README.md               # tabel cu repo-uri/unelte Claude Code studiate (skills, plugins, CLI-uri)
+SECURITY_AUDIT_REPORT.md # audit de securitate al acelor repo-uri
+repos/                  # clone locale ale repo-urilor auditate (ignorat de git)
 research/
   apps/                 # dezvoltare de aplicații
   startups/             # studii de caz, pattern-uri
