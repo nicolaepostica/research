@@ -1,0 +1,5 @@
+- [x] https://www.youtube.com/watch?v=JsGyIIlm7v0 - video research de startupuri de succes, paternuri → [notă](research/startups/2026-11-27-5-businessuri-it-plictisitoare.md)
+- [ ] https://www.youtube.com/watch?v=hhGFlBoJ-0o&pp=ugUEEgJydQ%3D%3D - desen animat făcut cu ai
+- [ ] Partea a 2-a a video-ului „5 business-uri IT plictisitoare” (Vibecoder School), când apare
+- [ ] „Utilitare plictisitoare” cu cerere dovedită pentru piața RO/MD (extrase bancare locale, e-Factura, documente ANAF)
+- [ ] Programmatic SEO în 2026: mai funcționează cu AI Overviews?
