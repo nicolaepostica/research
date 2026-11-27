@@ -1,5 +1,8 @@
 - [x] https://www.youtube.com/watch?v=JsGyIIlm7v0 - video research de startupuri de succes, paternuri → [notă](research/startups/2026-11-27-5-businessuri-it-plictisitoare.md)
-- [ ] https://www.youtube.com/watch?v=hhGFlBoJ-0o&pp=ugUEEgJydQ%3D%3D - desen animat făcut cu ai
+- [x] https://www.youtube.com/watch?v=hhGFlBoJ-0o&pp=ugUEEgJydQ%3D%3D - desen animat făcut cu ai → [notă](research/video/2026-11-27-desene-animate-ai-claude-remotion.md)
 - [ ] Partea a 2-a a video-ului „5 business-uri IT plictisitoare” (Vibecoder School), când apare
 - [ ] „Utilitare plictisitoare” cu cerere dovedită pentru piața RO/MD (extrase bancare locale, e-Factura, documente ANAF)
 - [ ] Programmatic SEO în 2026: mai funcționează cu AI Overviews?
+- [ ] Test practic: un episod pilot de desen animat cu Claude Code + Remotion skills + ElevenLabs (timp, cost, calitate)
+- [ ] CPM real TikTok Creator Rewards și YouTube Shorts pentru publicul RO/MD în 2026
+- [ ] Legislația RO/MD privind promovarea jocurilor de noroc de către influenceri
