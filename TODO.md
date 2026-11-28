@@ -6,3 +6,6 @@
 - [ ] Test practic: un episod pilot de desen animat cu Claude Code + Remotion skills + ElevenLabs (timp, cost, calitate)
 - [ ] CPM real TikTok Creator Rewards și YouTube Shorts pentru publicul RO/MD în 2026
 - [ ] Legislația RO/MD privind promovarea jocurilor de noroc de către influenceri
+- [x] https://www.instagram.com/reel/DgGDvOyIhFY/?evlk=eDZhbzJrYmRrYTQy - AI influencer monetizat prin stickere LINE → [notă](research/social-media/2026-11-28-ai-influencer-stickere-line.md)
+- [ ] Stickere LINE/Telegram ca monetizare: venituri reale (nu din marketing), cerințe tehnice, durata review-ului
+- [ ] Unelte pentru personaj AI consistent în video (Kling, Higgsfield, Hailuo etc.): cost și calitate în 2026
