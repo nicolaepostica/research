@@ -9,3 +9,9 @@
 - [x] https://www.instagram.com/reel/DgGDvOyIhFY/?evlk=eDZhbzJrYmRrYTQy - AI influencer monetizat prin stickere LINE → [notă](research/social-media/2026-11-28-ai-influencer-stickere-line.md)
 - [ ] Stickere LINE/Telegram ca monetizare: venituri reale (nu din marketing), cerințe tehnice, durata review-ului
 - [ ] Unelte pentru personaj AI consistent în video (Kling, Higgsfield, Hailuo etc.): cost și calitate în 2026
+- [x] Idee: generare de content cu monetizare prin programe de afiliere → [notă](research/marketing/2026-11-30-content-generat-monetizare-afiliere.md)
+- [ ] TikTok Shop: sunt România și Moldova eligibile pentru afiliați în 2026? Cerințe (urmăritori, PFA/firmă)
+- [ ] Profitshare și 2Performant: comisioane actuale pe categorii și politica pentru traficul din Telegram/social media
+- [ ] Impozitarea veniturilor din afiliere în RO (PFA/SRL) și în MD
+- [ ] Programe de afiliere SaaS/AI care plătesc în MD/RO (PayPal, Wise, prag minim de plată)
+- [ ] MVP: canal Telegram de reduceri eMAG cu bot de verificare a istoricului de preț
