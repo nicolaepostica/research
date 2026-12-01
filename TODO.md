@@ -10,10 +10,10 @@
 - [ ] Stickere LINE/Telegram ca monetizare: venituri reale (nu din marketing), cerințe tehnice, durata review-ului
 - [ ] Unelte pentru personaj AI consistent în video (Kling, Higgsfield, Hailuo etc.): cost și calitate în 2026
 - [x] Idee: generare de content cu monetizare prin programe de afiliere → [notă](research/marketing/2026-11-30-content-generat-monetizare-afiliere.md)
-- [ ] TikTok Shop: sunt România și Moldova eligibile pentru afiliați în 2026? Cerințe (urmăritori, PFA/firmă)
-- [ ] Profitshare și 2Performant: comisioane actuale pe categorii și politica pentru traficul din Telegram/social media
-- [ ] Impozitarea veniturilor din afiliere în RO (PFA/SRL) și în MD
-- [ ] Programe de afiliere SaaS/AI care plătesc în MD/RO (PayPal, Wise, prag minim de plată)
+- [x] TikTok Shop: sunt România și Moldova eligibile pentru afiliați în 2026? Cerințe (urmăritori, PFA/firmă) → [notă](research/marketing/2026-12-01-afiliere-practic-ro-md.md)
+- [x] Profitshare și 2Performant: comisioane actuale pe categorii și politica pentru traficul din Telegram/social media → [notă](research/marketing/2026-12-01-afiliere-practic-ro-md.md)
+- [x] Impozitarea veniturilor din afiliere în RO (PFA/SRL) și în MD → [notă](research/marketing/2026-12-01-afiliere-practic-ro-md.md)
+- [x] Programe de afiliere SaaS/AI care plătesc în MD/RO (PayPal, Wise, prag minim de plată) → [notă](research/marketing/2026-12-01-afiliere-practic-ro-md.md)
 - [ ] MVP: canal Telegram de reduceri eMAG cu bot de verificare a istoricului de preț
 - [ ] Interviuri cu 5–10 contabili din MD: cum importă extrasele bancare în 1C, cât timp pierd, cât ar plăti
 - [ ] e-Factura B2B Moldova: există un act normativ pentru obligativitate? (sursă primară SFS/MF)
@@ -26,3 +26,5 @@
 - [ ] Idei de mecanici hybrid-casual originale, ușor de înțeles vizual în 2 secunde
 - [ ] Cât de des apar AI Overviews / AI Mode la căutările în limba română? (test manual pe 50 de interogări din nișele noastre)
 - [ ] Prototip pSEO: 20 de pagini „import extras [bancă] în [program]” și observat indexarea în 90 de zile
+- [ ] Data lansării TikTok Shop în România (monitorizare lunară a paginii oficiale pentru selleri)
+- [ ] Regimul de freelancer MD: veniturile din afiliere/comisioane sunt eligibile? (întrebare la SFS sau contabil)
