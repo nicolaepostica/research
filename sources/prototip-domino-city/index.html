@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no">
+<title>Domino City – prototip</title>
+<style>html,body{margin:0;height:100%;background:#1d1b2e;overflow:hidden}#game{width:100%;height:100%}</style>
+</head>
+<body>
+<div id="game"></div>
+<script src="https://cdn.jsdelivr.net/npm/phaser@3.88.2/dist/phaser.min.js"></script>
+<script>
+// Domino City — prototip gri (mecanica #6). Plasezi piese, apoi împingi prima: lanțul trebuie să doboare toate țintele.
+const W = 1080, H = 1920, GROUND = 1500;
+const LEVELS = [
+  {pieces: 6, targets: [620, 900], hint: 'Pune piese între ținte. Apoi apasă ÎMPINGE.'},
+  {pieces: 8, targets: [520, 760, 980], hint: 'Trei ținte. Ai 8 piese.'},
+];
+
+class Play extends Phaser.Scene {
+  constructor() { super('play'); }
+  init(data) { this.levelIdx = data.level || 0; this.state = 'build'; }
+  create() {
+    const L = LEVELS[this.levelIdx];
+    this.matter.world.setBounds(0, 0, W, H);
+    this.add.rectangle(W / 2, (GROUND + H) / 2, W, H - GROUND, 0xf6e7d0);
+    this.matter.add.rectangle(W / 2, GROUND + 40, W, 80, {isStatic: true, label: 'ground'});
+    this.left = L.pieces;
+    this.pieces = [];
+    // first domino (pushed by player) is fixed at x=140
+    this.first = this.addDomino(140, true);
+    this.targets = L.targets.map((x) => {
+      const body = this.matter.add.rectangle(x, GROUND - 70, 34, 140, {density: 0.001, friction: 0.25, frictionStatic: 0.3, label: 'target'});
+      const g = this.add.rectangle(x, GROUND - 70, 34, 140, 0xffd23f).setStrokeStyle(4, 0xd7263d);
+      const star = this.add.text(x, GROUND - 175, '★', {fontSize: '56px', color: '#ffd23f'}).setOrigin(0.5);
+      return {body, g, star, down: false};
+    });
+    this.ui = this.add.text(40, 60, '', {fontFamily: 'Noto Sans, Arial', fontSize: '48px', color: '#ffffff'});
+    this.hint = this.add.text(40, 130, L.hint, {fontFamily: 'Noto Sans, Arial', fontSize: '36px', color: '#ffffffaa', wordWrap: {width: 1000}});
+    const btn = this.add.rectangle(W / 2, 1750, 520, 150, 0x2a9d8f).setInteractive();
+    this.btnText = this.add.text(W / 2, 1750, 'ÎMPINGE', {fontFamily: 'Noto Sans, Arial', fontSize: '64px', color: '#fff', fontStyle: 'bold'}).setOrigin(0.5);
+    btn.on('pointerdown', () => this.push());
+    this.input.on('pointerdown', (p) => {
+      if (this.state !== 'build' || p.y > GROUND || p.y < 250 || this.left <= 0) return;
+      if (Math.abs(p.x - 140) < 50) return;
+      this.addDomino(p.x, false); this.left--;
+    });
+    window.__game = this; // for automated tests
+  }
+  addDomino(x, first) {
+    const body = this.matter.add.rectangle(x, GROUND - 105, 26, 210, {density: 0.001, friction: 0.25, frictionStatic: 0.3, restitution: 0, label: 'domino'});
+    const g = this.add.rectangle(x, GROUND - 105, 26, 210, first ? 0xd7263d : 0x8ecae6).setStrokeStyle(4, 0x22223b);
+    this.pieces.push({body, g});
+    return body;
+  }
+  push() {
+    if (this.state !== 'build') return;
+    this.state = 'run';
+    this.matter.body.applyForce(this.first, {x: this.first.position.x, y: this.first.position.y - 80}, {x: 0.03, y: 0});
+    this.time.delayedCall(10000, () => this.finish());
+  }
+  finish() {
+    if (this.state !== 'run') return;
+    this.state = 'done';
+    const ok = this.targets.every((t) => t.down);
+    this.result = ok ? 'win' : 'lose';
+    this.add.rectangle(W / 2, 800, 900, 360, 0x000000, 0.75);
+    this.add.text(W / 2, 740, ok ? 'NIVEL TRECUT!' : 'Aproape…', {fontFamily: 'Noto Sans, Arial', fontSize: '84px', color: ok ? '#ffd23f' : '#ffffff', fontStyle: 'bold'}).setOrigin(0.5);
+    this.add.text(W / 2, 860, ok ? 'Atinge pentru nivelul următor' : 'Atinge pentru reîncercare', {fontFamily: 'Noto Sans, Arial', fontSize: '42px', color: '#ffffff'}).setOrigin(0.5);
+    this.input.once('pointerdown', () => this.scene.restart({level: ok ? (this.levelIdx + 1) % LEVELS.length : this.levelIdx}));
+  }
+  update() {
+    for (const p of this.pieces) { p.g.setPosition(p.body.position.x, p.body.position.y).setRotation(p.body.angle); }
+    for (const t of this.targets) {
+      t.g.setPosition(t.body.position.x, t.body.position.y).setRotation(t.body.angle);
+      t.star.setPosition(t.body.position.x, t.body.position.y - 105);
+      if (!t.down && Math.abs(t.body.angle) > 0.9) { t.down = true; t.star.setText('✔').setColor('#2a9d8f'); this.cameras.main.shake(120, 0.004); }
+    }
+    if (this.state === 'run' && this.targets.every((t) => t.down)) this.time.delayedCall(600, () => this.finish());
+    this.ui.setText(`Nivel ${this.levelIdx + 1} · piese: ${this.left} · ținte: ${this.targets.filter((t) => t.down).length}/${this.targets.length}`);
+  }
+}
+
+new Phaser.Game({
+  type: Phaser.AUTO, parent: 'game', backgroundColor: '#1d1b2e',
+  scale: {mode: Phaser.Scale.FIT, autoCenter: Phaser.Scale.CENTER_BOTH, width: W, height: H},
+  physics: {default: 'matter', matter: {gravity: {y: 1.2}, debug: false}},
+  scene: [Play],
+});
+</script>
+</body>
+</html>

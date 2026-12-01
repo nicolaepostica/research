@@ -22,7 +22,7 @@
 - [x] Joc pentru android, cu reclamă, paote și cu in game purchese, promo video facem pe tiktok/reels/shorts → [notă](research/apps/2026-12-01-joc-android-reclame-promo-video.md)
 - [x] eCPM-uri reale AdMob pentru RO/MD vs Tier 1 (rapoarte Appodeal/TopOn sau propriul cont) → [notă](research/social-media/2026-12-01-venit-pe-vizualizare-ro-md.md)
 - [x] Politica Google Play Families: restricții la reclame și IAP pentru jocurile pentru copii → [notă](research/apps/2026-12-01-google-play-families-reclame-copii.md)
-- [ ] Prototip: joc Phaser + Capacitor + AdMob (Capawesome) pe un dispozitiv real (timp, probleme)
+- [x] Prototip: joc Phaser + Capacitor + AdMob (Capawesome) pe un dispozitiv real (timp, probleme) → [notă](research/apps/2026-12-01-prototip-joc-phaser.md) (prototip web testat automat; APK + telefon mutat în sarcina de mai jos)
 - [x] Idei de mecanici hybrid-casual originale, ușor de înțeles vizual în 2 secunde → [notă](research/topics/2026-12-01-idei-mecanici-hybrid-casual.md)
 - [ ] Cât de des apar AI Overviews / AI Mode la căutările în limba română? (test manual pe 50 de interogări din nișele noastre)
 - [ ] Prototip pSEO: 20 de pagini „import extras [bancă] în [program]” și observat indexarea în 90 de zile
@@ -33,3 +33,4 @@
 - [ ] Test A/B: același plan de 5 s cu același personaj în Kling 3.0, Hailuo, Veo 3.1 Lite și Seedance 2.5 (consistență, cost real)
 - [x] Confirmare oficială a cotei de 16 % pentru câștigurile de capital la brokeri străini (act normativ) și statutul XTB → [notă](research/apps/2026-12-01-d212-investitori-broker-strain.md) (cota confirmată; XTB de verificat direct la broker)
 - [ ] Ascultare și ajustare a vocilor episodului pilot „Țeapa” + publicare de test pe Shorts/TikTok (retenție, comentarii)
+- [ ] Build APK Capacitor + AdMob (rewarded) pentru „Domino City” și test pe un telefon real (necesită Android SDK, JDK 21, dispozitiv)
