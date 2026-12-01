@@ -1,7 +1,7 @@
 - [x] https://www.youtube.com/watch?v=JsGyIIlm7v0 - video research de startupuri de succes, paternuri → [notă](research/startups/2026-11-27-5-businessuri-it-plictisitoare.md)
 - [x] https://www.youtube.com/watch?v=hhGFlBoJ-0o&pp=ugUEEgJydQ%3D%3D - desen animat făcut cu ai → [notă](research/video/2026-11-27-desene-animate-ai-claude-remotion.md)
-- [ ] Partea a 2-a a video-ului „5 business-uri IT plictisitoare” (Vibecoder School), când apare
-- [ ] „Utilitare plictisitoare” cu cerere dovedită pentru piața RO/MD (extrase bancare locale, e-Factura, documente ANAF)
+- [ ] Partea a 2-a a video-ului „5 business-uri IT plictisitoare” (Vibecoder School), când apare (verificat 2026-12-01: nu a apărut încă)
+- [x] „Utilitare plictisitoare” cu cerere dovedită pentru piața RO/MD (extrase bancare locale, e-Factura, documente ANAF) → [notă](research/apps/2026-12-01-utilitare-plictisitoare-ro-md.md)
 - [ ] Programmatic SEO în 2026: mai funcționează cu AI Overviews?
 - [ ] Test practic: un episod pilot de desen animat cu Claude Code + Remotion skills + ElevenLabs (timp, cost, calitate)
 - [ ] CPM real TikTok Creator Rewards și YouTube Shorts pentru publicul RO/MD în 2026
@@ -15,3 +15,7 @@
 - [ ] Impozitarea veniturilor din afiliere în RO (PFA/SRL) și în MD
 - [ ] Programe de afiliere SaaS/AI care plătesc în MD/RO (PayPal, Wise, prag minim de plată)
 - [ ] MVP: canal Telegram de reduceri eMAG cu bot de verificare a istoricului de preț
+- [ ] Interviuri cu 5–10 contabili din MD: cum importă extrasele bancare în 1C, cât timp pierd, cât ar plăti
+- [ ] e-Factura B2B Moldova: există un act normativ pentru obligativitate? (sursă primară SFS/MF)
+- [ ] D212 pentru investitori cu broker străin (IBKR, Trading 212, Revolut): ce unelte există deja în RO și cât costă
+- [ ] Verificat textul Legii 88/2026 privind scutirea persoanelor fizice cu CNP de la e-Factura
