@@ -17,13 +17,13 @@
 - [ ] MVP: canal Telegram de reduceri eMAG cu bot de verificare a istoricului de preț
 - [ ] Interviuri cu 5–10 contabili din MD: cum importă extrasele bancare în 1C, cât timp pierd, cât ar plăti
 - [x] e-Factura B2B Moldova: există un act normativ pentru obligativitate? (sursă primară SFS/MF) → [notă](research/misc/2026-12-01-e-factura-verificare-surse-primare.md)
-- [ ] D212 pentru investitori cu broker străin (IBKR, Trading 212, Revolut): ce unelte există deja în RO și cât costă
+- [x] D212 pentru investitori cu broker străin (IBKR, Trading 212, Revolut): ce unelte există deja în RO și cât costă → [notă](research/apps/2026-12-01-d212-investitori-broker-strain.md)
 - [x] Verificat textul Legii 88/2026 privind scutirea persoanelor fizice cu CNP de la e-Factura → [notă](research/misc/2026-12-01-e-factura-verificare-surse-primare.md)
 - [x] Joc pentru android, cu reclamă, paote și cu in game purchese, promo video facem pe tiktok/reels/shorts → [notă](research/apps/2026-12-01-joc-android-reclame-promo-video.md)
 - [x] eCPM-uri reale AdMob pentru RO/MD vs Tier 1 (rapoarte Appodeal/TopOn sau propriul cont) → [notă](research/social-media/2026-12-01-venit-pe-vizualizare-ro-md.md)
-- [ ] Politica Google Play Families: restricții la reclame și IAP pentru jocurile pentru copii
+- [x] Politica Google Play Families: restricții la reclame și IAP pentru jocurile pentru copii → [notă](research/apps/2026-12-01-google-play-families-reclame-copii.md)
 - [ ] Prototip: joc Phaser + Capacitor + AdMob (Capawesome) pe un dispozitiv real (timp, probleme)
-- [ ] Idei de mecanici hybrid-casual originale, ușor de înțeles vizual în 2 secunde
+- [x] Idei de mecanici hybrid-casual originale, ușor de înțeles vizual în 2 secunde → [notă](research/topics/2026-12-01-idei-mecanici-hybrid-casual.md)
 - [ ] Cât de des apar AI Overviews / AI Mode la căutările în limba română? (test manual pe 50 de interogări din nișele noastre)
 - [ ] Prototip pSEO: 20 de pagini „import extras [bancă] în [program]” și observat indexarea în 90 de zile
 - [ ] Data lansării TikTok Shop în România (monitorizare lunară a paginii oficiale pentru selleri)
@@ -31,3 +31,4 @@
 - [ ] MD: verificare directă pe sfs.md / monitorul.gov.md a statutului e-Factura B2B (lege adoptată sau nu)
 - [ ] Date proprii: RPM Shorts și eCPM AdMob reale după primele 100.000 de vizualizări / 10.000 de afișări
 - [ ] Test A/B: același plan de 5 s cu același personaj în Kling 3.0, Hailuo, Veo 3.1 Lite și Seedance 2.5 (consistență, cost real)
+- [ ] Confirmare oficială a cotei de 16 % pentru câștigurile de capital la brokeri străini (act normativ) și statutul XTB
