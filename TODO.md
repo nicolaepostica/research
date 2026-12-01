@@ -4,8 +4,8 @@
 - [x] „Utilitare plictisitoare” cu cerere dovedită pentru piața RO/MD (extrase bancare locale, e-Factura, documente ANAF) → [notă](research/apps/2026-12-01-utilitare-plictisitoare-ro-md.md)
 - [x] Programmatic SEO în 2026: mai funcționează cu AI Overviews? → [notă](research/marketing/2026-12-01-programmatic-seo-2026-ai-overviews.md)
 - [ ] Test practic: un episod pilot de desen animat cu Claude Code + Remotion skills + ElevenLabs (timp, cost, calitate)
-- [ ] CPM real TikTok Creator Rewards și YouTube Shorts pentru publicul RO/MD în 2026
-- [ ] Legislația RO/MD privind promovarea jocurilor de noroc de către influenceri
+- [x] CPM real TikTok Creator Rewards și YouTube Shorts pentru publicul RO/MD în 2026 → [notă](research/social-media/2026-12-01-venit-pe-vizualizare-ro-md.md)
+- [x] Legislația RO/MD privind promovarea jocurilor de noroc de către influenceri → [notă](research/marketing/2026-12-01-jocuri-de-noroc-influenceri-ro-md.md)
 - [x] https://www.instagram.com/reel/DgGDvOyIhFY/?evlk=eDZhbzJrYmRrYTQy - AI influencer monetizat prin stickere LINE → [notă](research/social-media/2026-11-28-ai-influencer-stickere-line.md)
 - [ ] Stickere LINE/Telegram ca monetizare: venituri reale (nu din marketing), cerințe tehnice, durata review-ului
 - [ ] Unelte pentru personaj AI consistent în video (Kling, Higgsfield, Hailuo etc.): cost și calitate în 2026
@@ -20,7 +20,7 @@
 - [ ] D212 pentru investitori cu broker străin (IBKR, Trading 212, Revolut): ce unelte există deja în RO și cât costă
 - [x] Verificat textul Legii 88/2026 privind scutirea persoanelor fizice cu CNP de la e-Factura → [notă](research/misc/2026-12-01-e-factura-verificare-surse-primare.md)
 - [x] Joc pentru android, cu reclamă, paote și cu in game purchese, promo video facem pe tiktok/reels/shorts → [notă](research/apps/2026-12-01-joc-android-reclame-promo-video.md)
-- [ ] eCPM-uri reale AdMob pentru RO/MD vs Tier 1 (rapoarte Appodeal/TopOn sau propriul cont)
+- [x] eCPM-uri reale AdMob pentru RO/MD vs Tier 1 (rapoarte Appodeal/TopOn sau propriul cont) → [notă](research/social-media/2026-12-01-venit-pe-vizualizare-ro-md.md)
 - [ ] Politica Google Play Families: restricții la reclame și IAP pentru jocurile pentru copii
 - [ ] Prototip: joc Phaser + Capacitor + AdMob (Capawesome) pe un dispozitiv real (timp, probleme)
 - [ ] Idei de mecanici hybrid-casual originale, ușor de înțeles vizual în 2 secunde
@@ -29,3 +29,4 @@
 - [ ] Data lansării TikTok Shop în România (monitorizare lunară a paginii oficiale pentru selleri)
 - [ ] Regimul de freelancer MD: veniturile din afiliere/comisioane sunt eligibile? (întrebare la SFS sau contabil)
 - [ ] MD: verificare directă pe sfs.md / monitorul.gov.md a statutului e-Factura B2B (lege adoptată sau nu)
+- [ ] Date proprii: RPM Shorts și eCPM AdMob reale după primele 100.000 de vizualizări / 10.000 de afișări
