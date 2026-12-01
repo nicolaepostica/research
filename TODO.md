@@ -7,8 +7,8 @@
 - [x] CPM real TikTok Creator Rewards și YouTube Shorts pentru publicul RO/MD în 2026 → [notă](research/social-media/2026-12-01-venit-pe-vizualizare-ro-md.md)
 - [x] Legislația RO/MD privind promovarea jocurilor de noroc de către influenceri → [notă](research/marketing/2026-12-01-jocuri-de-noroc-influenceri-ro-md.md)
 - [x] https://www.instagram.com/reel/DgGDvOyIhFY/?evlk=eDZhbzJrYmRrYTQy - AI influencer monetizat prin stickere LINE → [notă](research/social-media/2026-11-28-ai-influencer-stickere-line.md)
-- [ ] Stickere LINE/Telegram ca monetizare: venituri reale (nu din marketing), cerințe tehnice, durata review-ului
-- [ ] Unelte pentru personaj AI consistent în video (Kling, Higgsfield, Hailuo etc.): cost și calitate în 2026
+- [x] Stickere LINE/Telegram ca monetizare: venituri reale (nu din marketing), cerințe tehnice, durata review-ului → [notă](research/social-media/2026-12-01-stickere-line-telegram-venituri-reale.md)
+- [x] Unelte pentru personaj AI consistent în video (Kling, Higgsfield, Hailuo etc.): cost și calitate în 2026 → [notă](research/video/2026-12-01-personaj-ai-consistent-unelte.md)
 - [x] Idee: generare de content cu monetizare prin programe de afiliere → [notă](research/marketing/2026-11-30-content-generat-monetizare-afiliere.md)
 - [x] TikTok Shop: sunt România și Moldova eligibile pentru afiliați în 2026? Cerințe (urmăritori, PFA/firmă) → [notă](research/marketing/2026-12-01-afiliere-practic-ro-md.md)
 - [x] Profitshare și 2Performant: comisioane actuale pe categorii și politica pentru traficul din Telegram/social media → [notă](research/marketing/2026-12-01-afiliere-practic-ro-md.md)
@@ -30,3 +30,4 @@
 - [ ] Regimul de freelancer MD: veniturile din afiliere/comisioane sunt eligibile? (întrebare la SFS sau contabil)
 - [ ] MD: verificare directă pe sfs.md / monitorul.gov.md a statutului e-Factura B2B (lege adoptată sau nu)
 - [ ] Date proprii: RPM Shorts și eCPM AdMob reale după primele 100.000 de vizualizări / 10.000 de afișări
+- [ ] Test A/B: același plan de 5 s cu același personaj în Kling 3.0, Hailuo, Veo 3.1 Lite și Seedance 2.5 (consistență, cost real)
