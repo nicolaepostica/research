@@ -19,3 +19,8 @@
 - [ ] e-Factura B2B Moldova: există un act normativ pentru obligativitate? (sursă primară SFS/MF)
 - [ ] D212 pentru investitori cu broker străin (IBKR, Trading 212, Revolut): ce unelte există deja în RO și cât costă
 - [ ] Verificat textul Legii 88/2026 privind scutirea persoanelor fizice cu CNP de la e-Factura
+- [x] Joc pentru android, cu reclamă, paote și cu in game purchese, promo video facem pe tiktok/reels/shorts → [notă](research/apps/2026-12-01-joc-android-reclame-promo-video.md)
+- [ ] eCPM-uri reale AdMob pentru RO/MD vs Tier 1 (rapoarte Appodeal/TopOn sau propriul cont)
+- [ ] Politica Google Play Families: restricții la reclame și IAP pentru jocurile pentru copii
+- [ ] Prototip: joc Phaser + Capacitor + AdMob (Capawesome) pe un dispozitiv real (timp, probleme)
+- [ ] Idei de mecanici hybrid-casual originale, ușor de înțeles vizual în 2 secunde
