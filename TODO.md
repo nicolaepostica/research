@@ -3,7 +3,7 @@
 - [ ] Partea a 2-a a video-ului „5 business-uri IT plictisitoare” (Vibecoder School), când apare (verificat 2026-12-01: nu a apărut încă)
 - [x] „Utilitare plictisitoare” cu cerere dovedită pentru piața RO/MD (extrase bancare locale, e-Factura, documente ANAF) → [notă](research/apps/2026-12-01-utilitare-plictisitoare-ro-md.md)
 - [x] Programmatic SEO în 2026: mai funcționează cu AI Overviews? → [notă](research/marketing/2026-12-01-programmatic-seo-2026-ai-overviews.md)
-- [ ] Test practic: un episod pilot de desen animat cu Claude Code + Remotion skills + ElevenLabs (timp, cost, calitate)
+- [x] Test practic: un episod pilot de desen animat cu Claude Code + Remotion skills + ElevenLabs (timp, cost, calitate) → [notă](research/video/2026-12-01-test-pilot-desen-animat-remotion.md)
 - [x] CPM real TikTok Creator Rewards și YouTube Shorts pentru publicul RO/MD în 2026 → [notă](research/social-media/2026-12-01-venit-pe-vizualizare-ro-md.md)
 - [x] Legislația RO/MD privind promovarea jocurilor de noroc de către influenceri → [notă](research/marketing/2026-12-01-jocuri-de-noroc-influenceri-ro-md.md)
 - [x] https://www.instagram.com/reel/DgGDvOyIhFY/?evlk=eDZhbzJrYmRrYTQy - AI influencer monetizat prin stickere LINE → [notă](research/social-media/2026-11-28-ai-influencer-stickere-line.md)
@@ -32,3 +32,4 @@
 - [ ] Date proprii: RPM Shorts și eCPM AdMob reale după primele 100.000 de vizualizări / 10.000 de afișări
 - [ ] Test A/B: același plan de 5 s cu același personaj în Kling 3.0, Hailuo, Veo 3.1 Lite și Seedance 2.5 (consistență, cost real)
 - [x] Confirmare oficială a cotei de 16 % pentru câștigurile de capital la brokeri străini (act normativ) și statutul XTB → [notă](research/apps/2026-12-01-d212-investitori-broker-strain.md) (cota confirmată; XTB de verificat direct la broker)
+- [ ] Ascultare și ajustare a vocilor episodului pilot „Țeapa” + publicare de test pe Shorts/TikTok (retenție, comentarii)
