@@ -5,7 +5,7 @@
 - **Categorie:** apps
 - **Tag-uri:** #telegram #bot #emag #profitshare #istoric-pret #black-friday #mvp
 
-> Stare: **specificație și research de fezabilitate**. Botul nu e construit. Construcția cere cont Profitshare și un token de bot Telegram, adică decizii și conturi ale utilizatorului.
+> Stare: **codul MVP e scris și testat cu date sintetice** în [`sources/bot-reduceri-telegram/`](../../sources/bot-reduceri-telegram/): `bot.py` (doar biblioteca standard Python, istoric în SQLite, detector, mesaj cu sparkline și #publicitate, postare prin Bot API sau dry-run) și `test_bot.py`, care verifică trei cazuri: o reducere reală detectată, o reducere falsă cu preț umflat respinsă, un produs cu istoric scurt ignorat, plus faptul că nu repostează. **Lipsesc pentru lansare:** token de bot și canal (`TELEGRAM_BOT_TOKEN`, `TELEGRAM_CHAT_ID`), cont Profitshare, o sursă reală de prețuri (CSV `product_id,name,url,affiliate_url,price,ts`) și ~30–90 de zile de istoric colectat.
 
 ## Rezumat (TL;DR)
 

@@ -14,7 +14,7 @@
 - [x] Profitshare și 2Performant: comisioane actuale pe categorii și politica pentru traficul din Telegram/social media → [notă](research/marketing/2026-12-01-afiliere-practic-ro-md.md)
 - [x] Impozitarea veniturilor din afiliere în RO (PFA/SRL) și în MD → [notă](research/marketing/2026-12-01-afiliere-practic-ro-md.md)
 - [x] Programe de afiliere SaaS/AI care plătesc în MD/RO (PayPal, Wise, prag minim de plată) → [notă](research/marketing/2026-12-01-afiliere-practic-ro-md.md)
-- [ ] MVP: canal Telegram de reduceri eMAG cu bot de verificare a istoricului de preț → [specificație](research/apps/2026-12-01-mvp-telegram-reduceri-emag.md) (de construit; necesită cont Profitshare + token bot)
+- [ ] MVP: canal Telegram de reduceri eMAG cu bot de verificare a istoricului de preț → [specificație](research/apps/2026-12-01-mvp-telegram-reduceri-emag.md) (cod MVP scris și testat în sources/bot-reduceri-telegram/; pentru lansare lipsesc token bot, canal, cont Profitshare și istoric de prețuri)
 - [ ] Interviuri cu 5–10 contabili din MD: cum importă extrasele bancare în 1C, cât timp pierd, cât ar plăti → [ghid de interviu](research/apps/2026-12-01-ghid-interviuri-contabili-md.md) (de făcut de utilizator)
 - [x] e-Factura B2B Moldova: există un act normativ pentru obligativitate? (sursă primară SFS/MF) → [notă](research/misc/2026-12-01-e-factura-verificare-surse-primare.md)
 - [x] D212 pentru investitori cu broker străin (IBKR, Trading 212, Revolut): ce unelte există deja în RO și cât costă → [notă](research/apps/2026-12-01-d212-investitori-broker-strain.md)
