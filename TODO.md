@@ -16,9 +16,9 @@
 - [x] Programe de afiliere SaaS/AI care plătesc în MD/RO (PayPal, Wise, prag minim de plată) → [notă](research/marketing/2026-12-01-afiliere-practic-ro-md.md)
 - [ ] MVP: canal Telegram de reduceri eMAG cu bot de verificare a istoricului de preț
 - [ ] Interviuri cu 5–10 contabili din MD: cum importă extrasele bancare în 1C, cât timp pierd, cât ar plăti
-- [ ] e-Factura B2B Moldova: există un act normativ pentru obligativitate? (sursă primară SFS/MF)
+- [x] e-Factura B2B Moldova: există un act normativ pentru obligativitate? (sursă primară SFS/MF) → [notă](research/misc/2026-12-01-e-factura-verificare-surse-primare.md)
 - [ ] D212 pentru investitori cu broker străin (IBKR, Trading 212, Revolut): ce unelte există deja în RO și cât costă
-- [ ] Verificat textul Legii 88/2026 privind scutirea persoanelor fizice cu CNP de la e-Factura
+- [x] Verificat textul Legii 88/2026 privind scutirea persoanelor fizice cu CNP de la e-Factura → [notă](research/misc/2026-12-01-e-factura-verificare-surse-primare.md)
 - [x] Joc pentru android, cu reclamă, paote și cu in game purchese, promo video facem pe tiktok/reels/shorts → [notă](research/apps/2026-12-01-joc-android-reclame-promo-video.md)
 - [ ] eCPM-uri reale AdMob pentru RO/MD vs Tier 1 (rapoarte Appodeal/TopOn sau propriul cont)
 - [ ] Politica Google Play Families: restricții la reclame și IAP pentru jocurile pentru copii
@@ -28,3 +28,4 @@
 - [ ] Prototip pSEO: 20 de pagini „import extras [bancă] în [program]” și observat indexarea în 90 de zile
 - [ ] Data lansării TikTok Shop în România (monitorizare lunară a paginii oficiale pentru selleri)
 - [ ] Regimul de freelancer MD: veniturile din afiliere/comisioane sunt eligibile? (întrebare la SFS sau contabil)
+- [ ] MD: verificare directă pe sfs.md / monitorul.gov.md a statutului e-Factura B2B (lege adoptată sau nu)
