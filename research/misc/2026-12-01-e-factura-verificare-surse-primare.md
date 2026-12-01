@@ -42,6 +42,13 @@ Observații:
 | B2B rămâne voluntar. Nu există act legal pentru 01.10.2026. Lista SFS de obligați: 74 de companii (03.2026). Proiect de lege consultat în 02–03.2026 | [Beancount](https://beancount.io/blog/2026/10/04/moldova-tax-changes-2026-vat-threshold-e-invoicing-freelancer-guide) | plauzibil, dar sursă secundară |
 | În proiectul de lege din 09.2026 (simplificarea legislației fiscale și vamale), „e-Factura obligatorie B2B” apare **doar ca propunere a unei firme private** în tabelul de sinteză al consultării, alături de mențiunea că un sistem tip e-Transport e „inexistent încă în RM” | [gov.md, NU-599-MF-2026](https://gov.md/sites/default/files/media/documents/sedinte-de-guvern/2026-09/NU-599-MF-2026.pdf), p. ~304–305 | sursă primară, dar **nu e o normă** |
 
+**Verificare suplimentară (sfs.md, monitorul.fisc.md):** legis.md a răspuns cu 403, iar servicii.fisc.md e închis din 01.06.2025 (serviciile s-au mutat în „Cabinetul personal” de pe sfs.md). În catalogul e-Factura de pe [monitorul.fisc.md](https://monitorul.fisc.md/catalog/tematic/e-factura/) **nu apare niciun act din 2026 care să introducă obligativitatea generală B2B**. Cele mai recente: Ordinul SFS 121 din 04.03.2026 (ajustări pentru taxarea inversă la energie) și un articol din 20.11.2026 despre actele de predare-primire în e-Factura.
+
+Cum funcționează lista SFS a obligaților ([Monitorul Fiscal](https://monitorul.fisc.md/lista-agentilor-economici-obligati-de-a-utiliza-factura-fiscala-electronica-e-factura-extinsa-/)):
+- Baza legală: **Ordinul SFS 124/2019**, completat periodic (de exemplu Ordinul 157/2025 și Ordinul 489/2025, câte +10 firme). Lista avea ~78 de firme înainte de octombrie 2025, deci ~88 după.
+- Criterii (Instrucțiunea aprobată prin Ordinul SFS 645/2018): plătitor de TVA, cu risc de neconformare identificat prin analiza de risc, care îndeplinește **cel puțin 3 din 10 criterii**. Exemple: vânzări ≥500.000 lei/lună cu puțin personal sau active, peste 20 % din achiziții de la furnizori care nu confirmă livrările, fondator străin sau neidentificabil, comerț en-gros fără depozit declarat, impozite plătite ≤2 % în ultimii 3 ani.
+- Adică lista e un **instrument antifraudă**, nu o obligație generală.
+
 Concluzie: până la o lege sau hotărâre publicată în Monitorul Oficial al RM, B2B în MD e **voluntar**, cu excepția listei SFS. Pentru un produs (de exemplu un import e-Factura → 1C), cererea pe termen scurt vine din firmele de pe listă și din cele care o folosesc voluntar, nu dintr-o obligație generală.
 
 ## Idei aplicabile

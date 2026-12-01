@@ -26,6 +26,8 @@
 | Brokeri RO | rețin impozitul la sursă (3 % / 6 % în regimul anterior). Statutul XTB e neclar | [fricadebani.ro](https://fricadebani.ro/blog/declaratia-212-castig-capital-bursa) |
 | Deducerea de 400 € pentru investiții | există un ghid separat | [impoziteonline.ro](https://impoziteonline.ro/blog/deducere-400-euro-investitii-bursa-2026) |
 
+**Verificare suplimentară a cotei de 16 %:** confirmată de mai multe surse independente (ZF, Profit.ro cu un consultant fiscal, Financiarul). Exemplu din presă: câștig net de 10.000 lei în 2026 → 1.600 lei impozit. Actul normativ e atribuit **Legii 239/2025** (al doilea pachet fiscal) de [ZF](https://www.zf.ro/burse-fonduri-mutuale/bursa-impozite-vor-plati-1-ianuarie-2026-investitorii-tranzactii-22984186), iar alte surse îl leagă de [Legea 141/2025](https://static.anaf.ro/static/10/Anaf/legislatie/L_141_2025.pdf). Nu am identificat articolul exact din Codul fiscal. Pentru brokerii rezidenți, cotele sunt 3 % / 6 % (în funcție de perioada de deținere), iar dividendele 16 % din 2026 ([Financiarul](https://financiarul.ro/bursa/castigurile-bursiere-din-2026-se-taxeaza-cu-3-6-sau-16-cum-conteaza/), [Profit.ro](https://www.profit.ro/educatie-cu-profit/principalele-schimbari-fiscale-2026-andrei-popescu-consultant-fiscal-putem-avea-acelasi-randament-brut-castig-net-diferit-brokerii-straini-vom-datora-16-iar-acei-50-lei-peste-plafon-costa-2-430-lei-22443076)). Statutul XTB (reține sau nu la sursă) rămâne de confirmat direct la broker.
+
 ### Concurență
 
 | Unealtă | Ce face | Model |
