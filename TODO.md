@@ -2,7 +2,7 @@
 - [x] https://www.youtube.com/watch?v=hhGFlBoJ-0o&pp=ugUEEgJydQ%3D%3D - desen animat făcut cu ai → [notă](research/video/2026-11-27-desene-animate-ai-claude-remotion.md)
 - [ ] Partea a 2-a a video-ului „5 business-uri IT plictisitoare” (Vibecoder School), când apare (verificat 2026-12-01: nu a apărut încă)
 - [x] „Utilitare plictisitoare” cu cerere dovedită pentru piața RO/MD (extrase bancare locale, e-Factura, documente ANAF) → [notă](research/apps/2026-12-01-utilitare-plictisitoare-ro-md.md)
-- [ ] Programmatic SEO în 2026: mai funcționează cu AI Overviews?
+- [x] Programmatic SEO în 2026: mai funcționează cu AI Overviews? → [notă](research/marketing/2026-12-01-programmatic-seo-2026-ai-overviews.md)
 - [ ] Test practic: un episod pilot de desen animat cu Claude Code + Remotion skills + ElevenLabs (timp, cost, calitate)
 - [ ] CPM real TikTok Creator Rewards și YouTube Shorts pentru publicul RO/MD în 2026
 - [ ] Legislația RO/MD privind promovarea jocurilor de noroc de către influenceri
@@ -24,3 +24,5 @@
 - [ ] Politica Google Play Families: restricții la reclame și IAP pentru jocurile pentru copii
 - [ ] Prototip: joc Phaser + Capacitor + AdMob (Capawesome) pe un dispozitiv real (timp, probleme)
 - [ ] Idei de mecanici hybrid-casual originale, ușor de înțeles vizual în 2 secunde
+- [ ] Cât de des apar AI Overviews / AI Mode la căutările în limba română? (test manual pe 50 de interogări din nișele noastre)
+- [ ] Prototip pSEO: 20 de pagini „import extras [bancă] în [program]” și observat indexarea în 90 de zile
