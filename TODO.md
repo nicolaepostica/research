@@ -14,8 +14,8 @@
 - [x] Profitshare și 2Performant: comisioane actuale pe categorii și politica pentru traficul din Telegram/social media → [notă](research/marketing/2026-12-01-afiliere-practic-ro-md.md)
 - [x] Impozitarea veniturilor din afiliere în RO (PFA/SRL) și în MD → [notă](research/marketing/2026-12-01-afiliere-practic-ro-md.md)
 - [x] Programe de afiliere SaaS/AI care plătesc în MD/RO (PayPal, Wise, prag minim de plată) → [notă](research/marketing/2026-12-01-afiliere-practic-ro-md.md)
-- [ ] MVP: canal Telegram de reduceri eMAG cu bot de verificare a istoricului de preț
-- [ ] Interviuri cu 5–10 contabili din MD: cum importă extrasele bancare în 1C, cât timp pierd, cât ar plăti
+- [ ] MVP: canal Telegram de reduceri eMAG cu bot de verificare a istoricului de preț → [specificație](research/apps/2026-12-01-mvp-telegram-reduceri-emag.md) (de construit; necesită cont Profitshare + token bot)
+- [ ] Interviuri cu 5–10 contabili din MD: cum importă extrasele bancare în 1C, cât timp pierd, cât ar plăti → [ghid de interviu](research/apps/2026-12-01-ghid-interviuri-contabili-md.md) (de făcut de utilizator)
 - [x] e-Factura B2B Moldova: există un act normativ pentru obligativitate? (sursă primară SFS/MF) → [notă](research/misc/2026-12-01-e-factura-verificare-surse-primare.md)
 - [x] D212 pentru investitori cu broker străin (IBKR, Trading 212, Revolut): ce unelte există deja în RO și cât costă → [notă](research/apps/2026-12-01-d212-investitori-broker-strain.md)
 - [x] Verificat textul Legii 88/2026 privind scutirea persoanelor fizice cu CNP de la e-Factura → [notă](research/misc/2026-12-01-e-factura-verificare-surse-primare.md)
@@ -27,8 +27,8 @@
 - [ ] Cât de des apar AI Overviews / AI Mode la căutările în limba română? (test manual pe 50 de interogări din nișele noastre)
 - [ ] Prototip pSEO: 20 de pagini „import extras [bancă] în [program]” și observat indexarea în 90 de zile
 - [ ] Data lansării TikTok Shop în România (monitorizare lunară a paginii oficiale pentru selleri)
-- [ ] Regimul de freelancer MD: veniturile din afiliere/comisioane sunt eligibile? (întrebare la SFS sau contabil)
-- [ ] MD: verificare directă pe sfs.md / monitorul.gov.md a statutului e-Factura B2B (lege adoptată sau nu)
+- [x] Regimul de freelancer MD: veniturile din afiliere/comisioane sunt eligibile? (întrebare la SFS sau contabil) → [notă](research/marketing/2026-12-01-afiliere-practic-ro-md.md) (Legea 228/2025; eligibilitatea exactă a afilierii se confirmă la ASP/SFS)
+- [x] MD: verificare directă pe sfs.md / monitorul.gov.md a statutului e-Factura B2B (lege adoptată sau nu) → [notă](research/misc/2026-12-01-e-factura-verificare-surse-primare.md)
 - [ ] Date proprii: RPM Shorts și eCPM AdMob reale după primele 100.000 de vizualizări / 10.000 de afișări
 - [ ] Test A/B: același plan de 5 s cu același personaj în Kling 3.0, Hailuo, Veo 3.1 Lite și Seedance 2.5 (consistență, cost real)
-- [ ] Confirmare oficială a cotei de 16 % pentru câștigurile de capital la brokeri străini (act normativ) și statutul XTB
+- [x] Confirmare oficială a cotei de 16 % pentru câștigurile de capital la brokeri străini (act normativ) și statutul XTB → [notă](research/apps/2026-12-01-d212-investitori-broker-strain.md) (cota confirmată; XTB de verificat direct la broker)
